@@ -1,8 +1,11 @@
-{
-    "name": "vendy-officiel",
-    "version": "1.0.0",
-    "main": "index.js",
-    "scripts": { "start": "node index.js" },
-    "dependencies": { "axios": "^1.7.0", "express": "^4.19.0" }
-    }
-}
+ {
+     "name": "vendy-officiel",
+     "version": "1.0.0",… "main": "index.js",
+     "scripts": {
+      "start": "node index.js"
+       },
+       "dependencies": {
+       "express": "^4.19.0"
+       }
+        }
+ }
